@@ -1,0 +1,1 @@
+-- expand status enum via CHECK constraint recreation if needed (kept as documentation)
